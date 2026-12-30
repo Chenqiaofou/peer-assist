@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'Peer-Assist-v0.2.0-public-source-release.zip'
+      - 'Peer-Assist-v0.2.0-public-source-ci-fix.zip'
       - '.github/workflows/target-build.yml'
   workflow_dispatch:
 permissions:
@@ -25,9 +25,9 @@ jobs:
       - name: Verify and extract exact audited source
         shell: pwsh
         run: |
-          $zip = 'Peer-Assist-v0.2.0-public-source-release.zip'
+          $zip = 'Peer-Assist-v0.2.0-public-source-ci-fix.zip'
           $hash = (Get-FileHash -Algorithm SHA256 $zip).Hash.ToLower()
-          if ($hash -ne '8ad3ec765fd0201ea9f820f53745d1af5280d77961216cf2e354f63adbf5c865') { throw 'Source SHA-256 mismatch' }
+          if ($hash -ne '13138db271698f8a99193bf9a0a6ee94c05f8a5aec5d2c98aa310203667e9d4c') { throw 'Source SHA-256 mismatch' }
           Expand-Archive -LiteralPath $zip -DestinationPath unpacked
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5 verified tag
         with:
