@@ -1,7 +1,7 @@
 # Peer Assist
 <picture><source media="(prefers-color-scheme: dark)" srcset="overview-dark.svg"><img src="overview-light.svg" alt="One short consent-first MCP session with computer and browser support"></picture>
 
-[简体中文](README.zh-CN.md) · [Complete public source ZIP](Peer-Assist-v0.2.0-public-source-release.zip) · [Actions](../../actions) · [Security and boundaries](SECURITY.md) · MIT
+[简体中文](README.zh-CN.md) · [Complete public source ZIP](Peer-Assist-v0.2.0-public-source-ci-fix.zip) · [Actions](../../actions) · [Security and boundaries](SECURITY.md) · MIT
 
 Peer Assist is an experimental **consent-first** local MCP assistance tool for Mac and Windows, featuring a visible desktop console, specifically scoped diagnostics, and a narrow browser handoff. Every action requires the receiving device owner's approval. No cloud account service, unrestricted shell, remote mouse/keyboard, cookie/password collection, public listener, or unattended access is included.
 
@@ -9,7 +9,7 @@ Peer Assist is an experimental **consent-first** local MCP assistance tool for M
 
 The complete audited source tree (44 source/docs/test/build files) is published as a ZIP because direct Git transport is unavailable. Extract the ZIP and read its bilingual instructions. It contains the actual code, test suites, browser extension, and target-native build recipes.
 
-SHA-256: `8ad3ec765fd0201ea9f820f53745d1af5280d77961216cf2e354f63adbf5c865`
+SHA-256: `13138db271698f8a99193bf9a0a6ee94c05f8a5aec5d2c98aa310203667e9d4c`
 
 ## Owner approval
 <picture><source media="(prefers-color-scheme: dark)" srcset="consent-dark.svg"><img src="consent-light.svg" alt="Owner's visible confirmation, and a result receipt"></picture>

@@ -1,13 +1,13 @@
 # Peer Assist 朋友远程协助
 <picture><source media="(prefers-color-scheme: dark)" srcset="zh-overview-dark.svg"><img src="zh-overview-light.svg" alt="一个短时授权会话连接电脑与浏览器"></picture>
 
-[English](README.md) · [完整公开源码 ZIP](Peer-Assist-v0.2.0-public-source-release.zip) · [Windows 构建](../../actions) · MIT
+[English](README.md) · [完整公开源码 ZIP](Peer-Assist-v0.2.0-public-source-ci-fix.zip) · [Windows 构建](../../actions) · MIT
 
 Mac 与 Windows 的独立远程协助实验项目。朋友主动开启短时会话、逐项批准操作、随时结束。提供限定诊断、MCP 会话绑定与确认式浏览器页面交接。没有账号云端、任意命令、鼠标键盘远控、凭据读取、公网监听、无人值守功能。
 
 ## 源码
 由于当前 Git 传输不可用，完整 44 个源码、双语文档、测试和构建脚本以公开 ZIP 形式发布。解压后按其中说明操作。
-SHA-256：`8ad3ec765fd0201ea9f820f53745d1af5280d77961216cf2e354f63adbf5c865`
+SHA-256：`13138db271698f8a99193bf9a0a6ee94c05f8a5aec5d2c98aa310203667e9d4c`
 
 ## 本机逐次批准
 <picture><source media="(prefers-color-scheme: dark)" srcset="zh-consent-dark.svg"><img src="zh-consent-light.svg" alt="被协助者明确批准后执行并返回回执"></picture>
